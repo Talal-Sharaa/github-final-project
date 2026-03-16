@@ -1,0 +1,28 @@
+
+curl https://api.github.com/repos/talal-sharaa/mcino-Introduction-to-Git-and-GitHub/branches                                                                   
+[                                                                                                                      
+  {
+    "name": "bug-fix-revert",
+    "commit": {
+      "sha": "8ac2602210970d7f78adaed109dc5a08e7af3d31",
+      "url": "https://api.github.com/repos/Talal-Sharaa/mcino-Introduction-to-Git-and-GitHub/commits/8ac2602210970d7f78adaed109dc5a08e7af3d31"
+    },
+    "protected": false
+  },
+  {
+    "name": "bug-fix-typo",
+    "commit": {
+      "sha": "4bd09d36d9ee0d36ba7222f411856d8e87f64b5a",
+      "url": "https://api.github.com/repos/Talal-Sharaa/mcino-Introduction-to-Git-and-GitHub/commits/4bd09d36d9ee0d36ba7222f411856d8e87f64b5a"
+    },
+    "protected": false
+  },
+  {
+    "name": "main",
+    "commit": {
+      "sha": "4bd09d36d9ee0d36ba7222f411856d8e87f64b5a",
+      "url": "https://api.github.com/repos/Talal-Sharaa/mcino-Introduction-to-Git-and-GitHub/commits/4bd09d36d9ee0d36ba7222f411856d8e87f64b5a"
+    },
+    "protected": false
+  }
+]

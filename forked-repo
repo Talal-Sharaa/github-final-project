@@ -1,0 +1,15 @@
+Command: curl -s https://api.github.com/repos/Talal-Sharaa/mcino-Introduction-to-Git-and-GitHub
+
+Output:
+{
+  "id": 1183096634,
+  "node_id": "R_kgDORoSfOg",
+  "name": "mcino-Introduction-to-Git-and-GitHub",
+  "full_name": "Talal-Sharaa/mcino-Introduction-to-Git-and-GitHub",
+  "private": false,
+  "fork": true,
+  "parent": {
+    "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub",
+    "html_url": "https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub"
+  }
+}
